@@ -1,0 +1,21 @@
+{
+  "rows": 33434,
+  "kept": 10257,
+  "filtered": {
+    "未通過原開價篩選": 19271,
+    "目錄規格不匹配": 2302,
+    "日期不在有效範圍": 564,
+    "排除幣別、機況或異常金額": 668
+  },
+  "excludedByMad": 372,
+  "latestWindow": {
+    "window": "2026-12-10~2026-12-21",
+    "updatedAt": "2026-12-21",
+    "minSamples": 20,
+    "source": "歷史社團開價"
+  },
+  "bandCoverage": 22,
+  "variants": 255,
+  "changed": 24,
+  "checkedPairs": 423
+}
